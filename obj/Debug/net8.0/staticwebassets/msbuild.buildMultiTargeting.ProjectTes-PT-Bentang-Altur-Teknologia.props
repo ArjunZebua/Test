@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ProjectTes-PT-Bentang-Altur-Teknologia.props" />
+</Project>

@@ -1,0 +1,23 @@
+﻿@{
+    ViewBag.Title = "Number Filter";
+}
+
+<h2>Ganjil, Genap, Prima - Inheritance</h2>
+
+<form method="post">
+    <label>Enter numbers (comma separated):</label><br />
+    <input type="text" name="numbers" value="@ViewBag.Input" class="form-control" /><br />
+
+    <div>
+        <button type="submit" name="actionType" value="All" class="btn btn-primary">All Data</button>
+        <button type="submit" name="actionType" value="Even" class="btn btn-info">Even</button>
+        <button type="submit" name="actionType" value="Odd" class="btn btn-warning">Odd</button>
+        <button type="submit" name="actionType" value="Prime" class="btn btn-success">Prime</button>
+    </div>
+</form>
+
+<hr />
+<h4>Results:</h4>
+<div>
+    <input type="text" readonly value="@ViewBag.Result" class="form-control" />
+</div>

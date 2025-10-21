@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ProjectTes-PT-Bentang-Altur-Teknologia/1.0.0": {
+        "runtime": {
+          "ProjectTes-PT-Bentang-Altur-Teknologia.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProjectTes-PT-Bentang-Altur-Teknologia/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
